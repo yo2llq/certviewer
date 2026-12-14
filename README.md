@@ -125,4 +125,4 @@ Contributions are welcome. A useful one would be more friendly names in the `OID
 
 ## 📜 License
 
-[MIT](LICENSE)
+[BSD 3-Clause](LICENSE)
