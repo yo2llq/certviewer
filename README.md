@@ -35,8 +35,8 @@ It was written for EU qualified electronic signature tokens, such as the ones Ro
 ## 📦 Installation (Ubuntu / Debian)
 
 ```bash
-git clone https://github.com/<your-user>/linux-cert-viewer.git
-cd linux-cert-viewer
+git clone https://github.com/yo2llq/certviewer.git
+cd certviewer
 ./install.sh
 ```
 
